@@ -4,10 +4,10 @@
 
 I'm learning to turn real-world data into clear, useful insights through hands-on projects.
 
-- 🔭 Working on data analytics projects using Excel, SQL, Python, and Power BI
+- 🔭 Working on data analytics projects using Excel, SQL, Python and Power BI
 - 🌱 Learning data visualization and AI-powered workflows
 - 🤝 Open to collaborating on data analytics and data science projects
-- 💬 Ask me about Excel, SQL, data analysis, and AI productivity tools
+- 💬 Ask me about Excel, SQL, data analysis and AI productivity tools
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/balram-shah)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datawithbalram.in@gmail.com)
