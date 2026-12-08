@@ -1,5 +1,5 @@
 # 💫 Hi everyone..
-###   <br>-🔭  I'm currently working on improving my data analytics skills and building practical projects.<br>- 🤝 I'm looking to collaborate on data analytics, data science and AI-related projects.<br>- 💡 I'm looking for help with real-world data problems, SQL optimization and data visualization.<br>- 🌱 I'm currently learning Excel, SQL, Power BI, Python and AI-powered data analytics.<br>- 💬 Ask me about Excel, data analytics, data visualization and AI tools for productivity.<br>- ⚡ Fun fact: I love turning complex data into simple, meaningful insights that anyone can understand.
+###   <br>--🔭  I'm currently working on improving my data analytics skills and building practical projects.<br>- 🤝 I'm looking to collaborate on data analytics, data science and AI-related projects.<br>- 💡 I'm looking for help with real-world data problems, SQL optimization and data visualization.<br>- 🌱 I'm currently learning Excel, SQL, Power BI, Python and AI-powered data analytics.<br>- 💬 Ask me about Excel, data analytics, data visualization and AI tools for productivity.<br>- ⚡ Fun fact: I love turning complex data into simple, meaningful insights that anyone can understand.
 
 
 ## 🌐 Socials:
