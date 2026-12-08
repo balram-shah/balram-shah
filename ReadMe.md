@@ -49,6 +49,9 @@ I'm learning how to turn real-world data into meaningful insights through practi
 - [Heart Disease Prediction](https://github.com/balram-shah/Heart-Diseases-Prediction_ML)
 - [Clothing Sales Analysis](https://github.com/balram-shah/Clothing-Sales-Analysis-Data-Science-Project)
 - [Pizza Hut Sales Analysis](https://github.com/balram-shah/Pizza-Hut-Sales-Analysis-MySQL)
+- [Hotel Revenue Management System](https://github.com/balram-shah/Data-Science-Project-Of-Hotel-Revenue-Management-System)
+- [Airline Flight Fare Predictor](https://github.com/balram-shah/Data-Science-Project-Airline-Flight-Fare-Predictor)
+- [Customer Churn Analysis](https://github.com/balram-shah/ML-Project-Customer-Churn-Data-)
 
 ---
 
